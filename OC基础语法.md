@@ -1,3 +1,6 @@
+### self/super
+[iOS Objective-C 中的 self 与 super](https://www.jianshu.com/p/b0694644b1e4)
+
 ### atomic
 [从源代码理解atomic为什么不是线程安全](https://cloud.tencent.com/developer/article/1445940)
 
